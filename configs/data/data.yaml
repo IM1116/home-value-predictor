@@ -1,0 +1,16 @@
+# scikit-learnのCalifornia Housing Datasetのカラム名に対応
+features:
+  - MedInc        # Median income
+  - HouseAge      # House age
+  - AveRooms      # Average rooms
+  - AveBedrms     # Average bedrooms
+  - Population    # Population
+  - AveOccup      # Average occupancy
+  - Latitude      # Latitude
+  - Longitude     # Longitude
+
+target: MedHouseVal  # Median house value
+test_ratio: 0.2
+
+file_name: housing.csv
+path: src/data/raw
